@@ -1,85 +1,185 @@
 
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>فروشگاه گاوصندوق ایران کاوه</title>
+
 <style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, Arial, sans-serif;
+  background: #f3f0e8;
+  color: #17243b;
+}
+
+header {
+  background: linear-gradient(135deg,#101c32,#283c59);
+  color: #e8c477;
+  text-align: center;
+  padding: 32px 12px;
+}
+
+header h1 {
+  margin: 0 0 12px;
+  font-size: 25px;
+}
+
+header p {
+  color: white;
+  margin: 0;
+  line-height: 2;
+}
+
 .products {
   display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
-  gap: 25px;
-  padding: 25px;
-  background: #f3f1ec;
+  grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+  gap: 20px;
+  padding: 22px;
+  max-width: 1200px;
+  margin: auto;
 }
+
 .product {
   background: white;
-  border-radius: 15px;
+  border: 1px solid #d5b66f;
+  border-radius: 14px;
   overflow: hidden;
   text-align: center;
-  box-shadow: 0 5px 20px #0002;
-  border: 1px solid #d6ad58;
+  box-shadow: 0 5px 18px #00000014;
+  padding-bottom: 14px;
 }
+
 .product img {
+  display: block;
   width: 100%;
-  height: 330px;
+  height: 300px;
   object-fit: contain;
   padding: 12px;
-  background: linear-gradient(135deg,#e8e5de,#fff);
+  background: linear-gradient(135deg,#e9e5dc,#fff);
 }
+
 .product h3 {
-  color: #101d35;
-  padding: 10px;
+  font-size: 16px;
+  margin: 15px 5px;
 }
+
 .product a {
   display: block;
-  background: #d6ad58;
-  color: #101d35;
-  padding: 13px;
   margin: 12px;
-  border-radius: 8px;
+  padding: 13px;
+  background: #c9a34e;
+  color: #17243b;
   text-decoration: none;
+  border-radius: 8px;
   font-weight: bold;
 }
+
+.product a:active {
+  background: #ad8736;
+}
+
+footer {
+  background: #101c32;
+  color: white;
+  text-align: center;
+  padding: 25px 10px;
+  line-height: 2;
+}
+
+@media(max-width:500px) {
+  .products {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .product img {
+    height: 210px;
+  }
+
+  .product h3 {
+    font-size: 13px;
+  }
+
+  .product a {
+    font-size: 12px;
+    padding: 11px 3px;
+  }
+}
 </style>
+</head>
 
-<section class="products">
+<body>
 
-<div class="product">
-<img src="safe-1.jpg" alt="گاوصندوق ایران کاوه">
-<h3>گاوصندوق ایران کاوه مدل مشکی</h3>
-<a href="tel:0911511790">تماس: 0911511790</a>
-</div>
+<header>
+  <h1>گاوصندوق ایران کاوه</h1>
+  <p>عرضه انواع گاوصندوق خانگی، اداری و ضد سرقت</p>
+  <p>کیفیت، امنیت و اطمینان</p>
+</header>
 
-<div class="product">
-<img src="safe-2.jpg" alt="گاوصندوق دیجیتال">
-<h3>گاوصندوق دیجیتال</h3>
-<a href="tel:0911511790">تماس: 0911511790</a>
-</div>
+<section class="products" id="products"></section>
 
-<div class="product">
-<img src="safe-3.jpg" alt="گاوصندوق دو قلو">
-<h3>گاوصندوق دو قلو</h3>
-<a href="tel:0911511790">تماس: 0911511790</a>
-</div>
+<footer>
+  <h3>فروشگاه گاوصندوق ایران کاوه</h3>
+  <p>برای سفارش و مشاوره تماس بگیرید</p>
+  <p>شماره تماس: 0911511790</p>
+</footer>
 
-<div class="product">
-<img src="safe-4.jpg" alt="گاوصندوق دو طبقه">
-<h3>گاوصندوق دو طبقه</h3>
-<a href="tel:0911511790">تماس: 0911511790</a>
-</div>
+<script>
+const items = [
+  ["گاوصندوق مدل ۱", ["A1.jpg","A.1.jpg","A.1.png","A1.png"]],
+  ["گاوصندوق مدل ۲", ["A2.jpg","A.2.jpg","A.2.png","A2.png"]],
+  ["گاوصندوق مدل ۳", ["A3.jpg","A.3.jpg","A.3.png","A3.png"]],
+  ["گاوصندوق مدل ۴", ["A4.jpg","A.4.jpg","A.4.png","A4.png"]],
+  ["گاوصندوق مدل ۵", ["A5.jpg","A.5.jpg","A.5.png","A5.png"]],
+  ["گاوصندوق مدل ۶", ["A6.jpg","A.6.jpg","A.6.png","A6.png"]],
+  ["گاوصندوق مدل ۷", ["A7.jpg","A.7.jpg","A.7.png","A7.png"]],
+  ["گاوصندوق مدل ۸", ["A8.jpg","A.8.jpg","A.8.png","A8.png"]],
+  ["گاوصندوق مدل ۹", ["A9.jpg","A.9.jpg","A.9.png","A9.png"]],
+  ["گاوصندوق مدل ۱۰", ["A10.jpg","A.10.jpg","A.10.png","A10.png"]],
+  ["گاوصندوق ویژه ۱", ["AA1.png","A.A1.png","AA.1.png"]],
+  ["گاوصندوق ویژه ۲", ["AA2.png","AA.2.png","A.A2.png"]]
+];
 
-<div class="product">
-<img src="safe-5.jpg" alt="گاوصندوق ضد سرقت">
-<h3>گاوصندوق ضد سرقت</h3>
-<a href="tel:0911511790">تماس: 0911511790</a>
-</div>
+const container = document.getElementById("products");
 
-<div class="product">
-<img src="safe-6.jpg" alt="گاوصندوق اداری">
-<h3>گاوصندوق اداری</h3>
-<a href="tel:0911511790">تماس: 0911511790</a>
-</div>
+items.forEach((item, index) => {
+  const card = document.createElement("div");
+  card.className = "product";
 
-<div class="product">
-<img src="safe-7.jpg" alt="گاوصندوق فروشگاهی">
-<h3>گاوصندوق فروشگاهی</h3>
-<a href="tel:0911511790">تماس: 0911511790</a>
-</div>
+  const img = document.createElement("img");
+  img.alt = item[0];
 
-</section>
+  let position = 0;
+
+  img.onerror = function() {
+    position++;
+    if (position < item[1].length) {
+      img.src = item[1][position];
+    } else {
+      img.alt = "تصویر این محصول پیدا نشد";
+    }
+  };
+
+  img.src = item[1][0];
+
+  const title = document.createElement("h3");
+  title.textContent = item[0];
+
+  const link = document.createElement("a");
+  link.href = "tel:0911511790";
+  link.textContent = "تماس برای خرید: 0911511790";
+
+  card.append(img, title, link);
+  container.appendChild(card);
+});
+</script>
+
+</body>
+</html>
