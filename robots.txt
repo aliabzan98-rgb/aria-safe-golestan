@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aliabzan98-rgb.github.io/aria-safe-golestan/sitemap.xml
