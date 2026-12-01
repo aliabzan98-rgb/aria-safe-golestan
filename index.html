@@ -1,185 +1,92 @@
-
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>فروشگاه گاوصندوق ایران کاوه</title>
-
+<meta name="theme-color" content="#111827">
+<meta name="description" content="آریا سیف گلستان؛ عرضه انواع گاوصندوق خانگی، اداری و دیواری با مشاوره رایگان و ارسال به سراسر کشور.">
+<title>آریا سیف گلستان | گاوصندوق ایران</title>
 <style>
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  font-family: Tahoma, Arial, sans-serif;
-  background: #f3f0e8;
-  color: #17243b;
-}
-
-header {
-  background: linear-gradient(135deg,#101c32,#283c59);
-  color: #e8c477;
-  text-align: center;
-  padding: 32px 12px;
-}
-
-header h1 {
-  margin: 0 0 12px;
-  font-size: 25px;
-}
-
-header p {
-  color: white;
-  margin: 0;
-  line-height: 2;
-}
-
-.products {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
-  gap: 20px;
-  padding: 22px;
-  max-width: 1200px;
-  margin: auto;
-}
-
-.product {
-  background: white;
-  border: 1px solid #d5b66f;
-  border-radius: 14px;
-  overflow: hidden;
-  text-align: center;
-  box-shadow: 0 5px 18px #00000014;
-  padding-bottom: 14px;
-}
-
-.product img {
-  display: block;
-  width: 100%;
-  height: 300px;
-  object-fit: contain;
-  padding: 12px;
-  background: linear-gradient(135deg,#e9e5dc,#fff);
-}
-
-.product h3 {
-  font-size: 16px;
-  margin: 15px 5px;
-}
-
-.product a {
-  display: block;
-  margin: 12px;
-  padding: 13px;
-  background: #c9a34e;
-  color: #17243b;
-  text-decoration: none;
-  border-radius: 8px;
-  font-weight: bold;
-}
-
-.product a:active {
-  background: #ad8736;
-}
-
-footer {
-  background: #101c32;
-  color: white;
-  text-align: center;
-  padding: 25px 10px;
-  line-height: 2;
-}
-
-@media(max-width:500px) {
-  .products {
-    grid-template-columns: repeat(2,minmax(0,1fr));
-    gap: 12px;
-    padding: 12px;
-  }
-
-  .product img {
-    height: 210px;
-  }
-
-  .product h3 {
-    font-size: 13px;
-  }
-
-  .product a {
-    font-size: 12px;
-    padding: 11px 3px;
-  }
-}
+:root{--ink:#101827;--ink2:#1d293b;--gold:#d8b15e;--gold2:#f0d99c;--paper:#f7f5ef;--muted:#667085}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--paper);color:#182235;line-height:1.9}
+a{color:inherit}
+header{background:radial-gradient(ellipse at top,#34435c 0,#172337 52%,#0d1523 100%);color:white;padding:22px 18px 58px}
+nav{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.brand{font-weight:bold;color:var(--gold2);font-size:19px;text-decoration:none}
+nav .links{display:flex;gap:18px;flex-wrap:wrap}
+nav .links a{color:#f5f0e5;text-decoration:none;font-size:14px}
+.hero{max-width:1000px;margin:60px auto 0;text-align:center}
+.eyebrow{color:var(--gold2);letter-spacing:1px;font-size:14px}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.5;margin:8px 0;color:#f8e6b7}
+.hero p{max-width:720px;margin:10px auto 24px;color:#e5e7eb;font-size:16px}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;border-radius:9px;padding:11px 22px;font-weight:bold}
+.btn.gold{background:var(--gold);color:#172033}
+.btn.outline{border:1px solid #d8c28d;color:#fff}
+section{padding:48px 18px}
+.wrap{max-width:1120px;margin:auto}
+.section-head{text-align:center;margin-bottom:26px}
+.section-head h2{margin:0;color:var(--ink);font-size:27px}
+.section-head p{color:var(--muted);margin:7px 0}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.product{background:#fff;border:1px solid #e6d7b3;border-radius:15px;overflow:hidden;box-shadow:0 7px 24px #1720330d;display:flex;flex-direction:column}
+.product img{width:100%;height:250px;object-fit:contain;background:linear-gradient(145deg,#eeece5,#fff);padding:12px;display:block}
+.product .details{padding:13px 15px 16px;text-align:center;display:flex;flex-direction:column;flex:1}
+.product h3{font-size:16px;margin:0 0 7px;color:var(--ink)}
+.product p{font-size:13px;color:var(--muted);margin:0 0 12px}
+.product .btn{margin-top:auto;padding:9px 12px;font-size:14px}
+.about{background:#fff}
+.about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.feature{background:var(--paper);border:1px solid #eee3c9;border-radius:12px;padding:18px;text-align:center}
+.feature strong{display:block;color:#9b742d;font-size:17px;margin-bottom:5px}
+.contact{background:var(--ink);color:#fff;text-align:center}
+.contact h2{color:var(--gold2);margin-top:0}
+.contact p{color:#e5e7eb}
+.contact .phone{font-size:clamp(23px,4vw,32px);font-weight:bold;color:#f3d58c;direction:ltr;display:inline-block;text-decoration:none;margin:8px 0}
+footer{background:#0b1220;color:#cbd5e1;text-align:center;padding:20px 12px;font-size:13px}
+footer strong{color:var(--gold2)}
+@media(max-width:560px){header{padding-bottom:42px}.hero{margin-top:38px}nav{justify-content:center}.links{justify-content:center}.product img{height:205px}section{padding:38px 13px}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.product h3{font-size:13px}.product p{font-size:11px}.product .btn{font-size:11px;padding:9px 4px}}
 </style>
 </head>
-
 <body>
-
-<header>
-  <h1>گاوصندوق ایران کاوه</h1>
-  <p>عرضه انواع گاوصندوق خانگی، اداری و ضد سرقت</p>
-  <p>کیفیت، امنیت و اطمینان</p>
+<header id="home">
+<nav>
+<a class="brand" href="#home">ARIA SAFE | آریا سیف گلستان</a>
+<div class="links"><a href="#home">خانه</a><a href="#products">محصولات</a><a href="#about">درباره ما</a><a href="#contact">تماس با ما</a></div>
+</nav>
+<div class="hero">
+<div class="eyebrow">امنیت، اعتماد، آرامش</div>
+<h1>گاوصندوق ایران<br>آریا سیف گلستان</h1>
+<p>عرضه انواع گاوصندوق خانگی، اداری و دیواری؛ همراه با مشاوره رایگان و ارسال به سراسر کشور.</p>
+<div class="actions"><a class="btn gold" href="#products">مشاهده محصولات</a><a class="btn outline" href="tel:09115117790">تماس و مشاوره رایگان</a></div>
+</div>
 </header>
-
-<section class="products" id="products"></section>
-
-<footer>
-  <h3>فروشگاه گاوصندوق ایران کاوه</h3>
-  <p>برای سفارش و مشاوره تماس بگیرید</p>
-  <p>شماره تماس: 0911511790</p>
-</footer>
-
-<script>
-const items = [
-  ["گاوصندوق مدل ۱", ["A1.jpg","A.1.jpg","A.1.png","A1.png"]],
-  ["گاوصندوق مدل ۲", ["A2.jpg","A.2.jpg","A.2.png","A2.png"]],
-  ["گاوصندوق مدل ۳", ["A3.jpg","A.3.jpg","A.3.png","A3.png"]],
-  ["گاوصندوق مدل ۴", ["A4.jpg","A.4.jpg","A.4.png","A4.png"]],
-  ["گاوصندوق مدل ۵", ["A5.jpg","A.5.jpg","A.5.png","A5.png"]],
-  ["گاوصندوق مدل ۶", ["A6.jpg","A.6.jpg","A.6.png","A6.png"]],
-  ["گاوصندوق مدل ۷", ["A7.jpg","A.7.jpg","A.7.png","A7.png"]],
-  ["گاوصندوق مدل ۸", ["A8.jpg","A.8.jpg","A.8.png","A8.png"]],
-  ["گاوصندوق مدل ۹", ["A9.jpg","A.9.jpg","A.9.png","A9.png"]],
-  ["گاوصندوق مدل ۱۰", ["A10.jpg","A.10.jpg","A.10.png","A10.png"]],
-  ["گاوصندوق ویژه ۱", ["AA1.png","A.A1.png","AA.1.png"]],
-  ["گاوصندوق ویژه ۲", ["AA2.png","AA.2.png","A.A2.png"]]
-];
-
-const container = document.getElementById("products");
-
-items.forEach((item, index) => {
-  const card = document.createElement("div");
-  card.className = "product";
-
-  const img = document.createElement("img");
-  img.alt = item[0];
-
-  let position = 0;
-
-  img.onerror = function() {
-    position++;
-    if (position < item[1].length) {
-      img.src = item[1][position];
-    } else {
-      img.alt = "تصویر این محصول پیدا نشد";
-    }
-  };
-
-  img.src = item[1][0];
-
-  const title = document.createElement("h3");
-  title.textContent = item[0];
-
-  const link = document.createElement("a");
-  link.href = "tel:0911511790";
-  link.textContent = "تماس برای خرید: 0911511790";
-
-  card.append(img, title, link);
-  container.appendChild(card);
-});
-</script>
-
+<section id="products">
+<div class="wrap">
+<div class="section-head"><h2>محصولات آریا سیف</h2><p>برای اطلاع از قیمت و دریافت راهنمایی، با ما تماس بگیرید.</p></div>
+<div class="products">
+<article class="product"><img src="A.1.jpg" alt="گاوصندوق آریا سیف مدل ۱" loading="lazy"><div class="details"><h3>گاوصندوق مدل ۱</h3><p>مناسب استفاده خانگی و اداری</p><a class="btn gold" href="tel:09115117790">استعلام قیمت و خرید</a></div></article>
+<article class="product"><img src="A.10.jpg" alt="گاوصندوق آریا سیف مدل ۲" loading="lazy"><div class="details"><h3>گاوصندوق مدل ۲</h3><p>برای انتخاب مدل مناسب مشاوره بگیرید</p><a class="btn gold" href="tel:09115117790">استعلام قیمت و خرید</a></div></article>
+<article class="product"><img src="file_0000000052fc8210a9f805afc76504e7.png" alt="گاوصندوق آریا سیف مدل ۳" loading="lazy"><div class="details"><h3>گاوصندوق مدل ۳</h3><p>مناسب منزل و محل کار</p><a class="btn gold" href="tel:09115117790">استعلام قیمت و خرید</a></div></article>
+<article class="product"><img src="file_0000000071dc81f4984da31aa23e9295.png" alt="گاوصندوق آریا سیف مدل ۴" loading="lazy"><div class="details"><h3>گاوصندوق مدل ۴</h3><p>مشاوره برای انتخاب و خرید</p><a class="btn gold" href="tel:09115117790">استعلام قیمت و خرید</a></div></article>
+<article class="product"><img src="file_0000000087a082469c614724791a4033.png" alt="گاوصندوق آریا سیف مدل ۵" loading="lazy"><div class="details"><h3>گاوصندوق مدل ۵</h3><p>مناسب نگهداری اسناد و اشیای ارزشمند</p><a class="btn gold" href="tel:09115117790">استعلام قیمت و خرید</a></div></article>
+<article class="product"><img src="file_000000008eb082109643d8b1aba6cdf5.png" alt="گاوصندوق آریا سیف مدل ۶" loading="lazy"><div class="details"><h3>گاوصندوق مدل ۶</h3><p>برای دریافت جزئیات تماس بگیرید</p><a class="btn gold" href="tel:09115117790">استعلام قیمت و خرید</a></div></article>
+<article class="product"><img src="file_00000000b5388210a11e673044f2b81e.png" alt="گاوصندوق آریا سیف مدل ۷" loading="lazy"><div class="details"><h3>گاوصندوق مدل ۷</h3><p>مناسب کاربردهای مختلف</p><a class="btn gold" href="tel:09115117790">استعلام قیمت و خرید</a></div></article>
+<article class="product"><img src="file_00000000ef8881f49f898736b07ba1c1.png" alt="گاوصندوق آریا سیف مدل ۸" loading="lazy"><div class="details"><h3>گاوصندوق مدل ۸</h3><p>راهنمایی و مشاوره پیش از خرید</p><a class="btn gold" href="tel:09115117790">استعلام قیمت و خرید</a></div></article>
+</div>
+</div>
+</section>
+<section class="about" id="about">
+<div class="wrap">
+<div class="section-head"><h2>چرا آریا سیف گلستان؟</h2><p>همراه شما برای انتخاب امنیت مطمئن‌تر</p></div>
+<div class="about-grid"><div class="feature"><strong>مشاوره رایگان</strong>برای انتخاب گاوصندوق متناسب با نیازتان</div><div class="feature"><strong>تنوع محصولات</strong>مدل‌های خانگی، اداری و دیواری</div><div class="feature"><strong>ارسال سراسری</strong>هماهنگی سفارش و ارسال به سراسر کشور</div></div>
+</div>
+</section>
+<section class="contact" id="contact">
+<div class="wrap"><h2>برای سفارش و مشاوره با ما تماس بگیرید</h2><p>آریا سیف گلستان؛ امنیتی که می‌توانید به آن اعتماد کنید.</p><a class="phone" href="tel:09115117790">09115117790</a><div><a class="btn gold" href="tel:09115117790">تماس مستقیم</a></div></div>
+</section>
+<footer><strong>آریا سیف گلستان | گاوصندوق ایران</strong><br>تمام حقوق این وب‌سایت محفوظ است.</footer>
 </body>
 </html>
