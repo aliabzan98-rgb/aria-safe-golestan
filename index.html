@@ -1,1 +1,328 @@
 
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101d35">
+  <meta name="description" content="فروشگاه آریا سیف گلستان، عرضه انواع گاوصندوق خانگی، اداری و دیجیتال.">
+  <title>آریا سیف گلستان | فروش تخصصی گاوصندوق</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      background: #f7f7f5;
+      color: #17243b;
+      line-height: 1.9;
+    }
+    :root {
+      --navy: #101d35;
+      --navy2: #1b2d4d;
+      --gold: #d6ad58;
+      --cream: #f7f3e9;
+    }
+    a { text-decoration: none; color: inherit; }
+    .topbar {
+      background: var(--gold);
+      color: #17243b;
+      text-align: center;
+      padding: 7px 12px;
+      font-size: 13px;
+    }
+    header {
+      background: var(--navy);
+      color: white;
+      padding: 15px 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-icon { font-size: 34px; }
+    .brand h1 { font-size: 21px; color: var(--gold); }
+    .brand small { display: block; font-size: 11px; color: #ddd; }
+    nav { display: flex; gap: 22px; align-items: center; }
+    nav a { font-size: 14px; color: white; }
+    nav a:hover { color: var(--gold); }
+    .call-btn, .gold-btn {
+      background: var(--gold);
+      color: var(--navy);
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: bold;
+      display: inline-block;
+    }
+    .hero {
+      min-height: 430px;
+      padding: 65px 7%;
+      background: linear-gradient(110deg, #101d35, #263b5d);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .hero-text { max-width: 580px; }
+    .hero h2 { font-size: clamp(28px, 5vw, 43px); line-height: 1.7; }
+    .hero h2 span { color: var(--gold); }
+    .hero p { color: #e0e5ed; margin: 15px 0 25px; }
+    .hero-art {
+      width: 220px;
+      height: 220px;
+      border: 2px solid var(--gold);
+      border-radius: 28px;
+      display: grid;
+      place-items: center;
+      font-size: 105px;
+      background: #ffffff0b;
+      margin: auto;
+    }
+    .section { padding: 55px 6%; }
+    .section-title { text-align: center; margin-bottom: 30px; }
+    .section-title h2 { font-size: 27px; color: var(--navy); }
+    .section-title p { color: #777; font-size: 14px; }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 16px;
+    }
+    .feature {
+      background: white;
+      border: 1px solid #eee;
+      border-radius: 13px;
+      padding: 22px;
+      text-align: center;
+    }
+    .feature span { font-size: 32px; }
+    .feature h3 { font-size: 16px; margin: 8px 0; }
+    .feature p { color: #777; font-size: 13px; }
+    .products { background: var(--cream); }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 20px;
+    }
+    .product {
+      background: white;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid #eee;
+      text-align: center;
+      padding-bottom: 20px;
+      transition: transform .2s;
+    }
+    .product:hover { transform: translateY(-5px); }
+    .product-img {
+      height: 155px;
+      background: linear-gradient(135deg, #172844, #405575);
+      display: grid;
+      place-items: center;
+      font-size: 76px;
+    }
+    .product h3 { margin: 13px 8px 4px; font-size: 17px; }
+    .product p { font-size: 13px; color: #777; padding: 0 12px; }
+    .product .price {
+      color: #9b762c;
+      font-weight: bold;
+      margin: 9px;
+    }
+    .product .order {
+      display: inline-block;
+      background: var(--navy);
+      color: white;
+      padding: 8px 20px;
+      border-radius: 7px;
+      font-size: 13px;
+    }
+    .about {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+    }
+    .about h2 { color: var(--gold); margin-bottom: 12px; }
+    .about p { max-width: 700px; margin: auto; color: #e1e4eb; }
+    .contact { text-align: center; }
+    .contact h2 { margin-bottom: 10px; }
+    .contact-number {
+      font-size: 23px;
+      color: #a17b32;
+      font-weight: bold;
+      direction: ltr;
+      display: inline-block;
+      margin: 12px;
+    }
+    .contact-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 15px;
+    }
+    .whatsapp {
+      background: #168c55;
+      color: white;
+      padding: 11px 20px;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    footer {
+      background: #0a1426;
+      color: #ddd;
+      text-align: center;
+      padding: 25px 12px;
+      font-size: 13px;
+    }
+    footer strong { color: var(--gold); }
+    @media(max-width:650px) {
+      header { justify-content: center; }
+      nav { width: 100%; justify-content: center; gap: 14px; flex-wrap: wrap; }
+      nav a { font-size: 12px; }
+      .hero { text-align: center; padding: 45px 6%; }
+      .hero-art { width: 150px; height: 150px; font-size: 75px; }
+      .section { padding: 40px 5%; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="topbar">
+  فروش تخصصی انواع گاوصندوق | آریا سیف گلستان
+</div>
+
+<header>
+  <div class="brand">
+    <span class="brand-icon">🔐</span>
+    <div>
+      <h1>آریا سیف گلستان</h1>
+      <small>امنیت، اعتماد، آرامش</small>
+    </div>
+  </div>
+  <nav>
+    <a href="#home">صفحه اصلی</a>
+    <a href="#products">محصولات</a>
+    <a href="#about">درباره ما</a>
+    <a href="#contact">تماس با ما</a>
+  </nav>
+  <a class="call-btn" href="tel:09115117790">تماس با فروشگاه</a>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-text">
+    <h2>امنیت دارایی‌های شما<br><span>اولویت ماست</span></h2>
+    <p>
+      به فروشگاه آریا سیف گلستان خوش آمدید.
+      برای انتخاب گاوصندوق مناسب خانه یا محل کارتان
+      با ما تماس بگیرید.
+    </p>
+    <a href="#products" class="gold-btn">مشاهده محصولات</a>
+    <a href="#contact" class="call-btn">مشاوره و سفارش</a>
+  </div>
+  <div class="hero-art">🔐</div>
+</section>
+
+<section class="section">
+  <div class="section-title">
+    <h2>چرا آریا سیف گلستان؟</h2>
+    <p>همراه شما برای انتخاب امنیت مطمئن</p>
+  </div>
+  <div class="features">
+    <div class="feature">
+      <span>🛡️</span>
+      <h3>امنیت و اطمینان</h3>
+      <p>کمک به انتخاب گاوصندوق متناسب با نیاز شما</p>
+    </div>
+    <div class="feature">
+      <span>🏠</span>
+      <h3>تنوع محصولات</h3>
+      <p>معرفی گزینه‌های خانگی و اداری</p>
+    </div>
+    <div class="feature">
+      <span>📞</span>
+      <h3>پاسخگویی</h3>
+      <p>ارتباط مستقیم برای دریافت راهنمایی و قیمت</p>
+    </div>
+    <div class="feature">
+      <span>🤝</span>
+      <h3>مشاوره خرید</h3>
+      <p>راهنمایی برای انتخاب محصول مناسب</p>
+    </div>
+  </div>
+</section>
+
+<section class="section products" id="products">
+  <div class="section-title">
+    <h2>دسته‌بندی محصولات</h2>
+    <p>برای اطلاع از مدل‌های موجود و قیمت روز تماس بگیرید</p>
+  </div>
+  <div class="product-grid">
+    <article class="product">
+      <div class="product-img">🔐</div>
+      <h3>گاوصندوق خانگی</h3>
+      <p>مناسب نگهداری اسناد و اشیای ارزشمند در منزل</p>
+      <div class="price">استعلام قیمت</div>
+      <a class="order" href="tel:09115117790">سفارش و مشاوره</a>
+    </article>
+    <article class="product">
+      <div class="product-img">🏢</div>
+      <h3>گاوصندوق اداری</h3>
+      <p>گزینه‌هایی برای محیط‌های کاری و اداری</p>
+      <div class="price">استعلام قیمت</div>
+      <a class="order" href="tel:09115117790">سفارش و مشاوره</a>
+    </article>
+    <article class="product">
+      <div class="product-img">🔢</div>
+      <h3>گاوصندوق دیجیتال</h3>
+      <p>مدل‌های مجهز به قفل و رمز دیجیتال</p>
+      <div class="price">استعلام قیمت</div>
+      <a class="order" href="tel:09115117790">سفارش و مشاوره</a>
+    </article>
+    <article class="product">
+      <div class="product-img">🔥</div>
+      <h3>گاوصندوق نسوز</h3>
+      <p>برای بررسی مدل‌های دارای قابلیت مقاومت در برابر حرارت</p>
+      <div class="price">استعلام قیمت</div>
+      <a class="order" href="tel:09115117790">سفارش و مشاوره</a>
+    </article>
+  </div>
+</section>
+
+<section class="section about" id="about">
+  <h2>درباره آریا سیف گلستان</h2>
+  <p>
+    آریا سیف گلستان با هدف معرفی و عرضه انواع گاوصندوق،
+    همراه شما در انتخاب محصول متناسب با نیازتان است.
+    برای اطلاع از مشخصات، موجودی و قیمت محصولات
+    با ما در ارتباط باشید.
+  </p>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="section-title">
+    <h2>با ما در ارتباط باشید</h2>
+    <p>برای دریافت مشاوره و اطلاع از قیمت محصولات تماس بگیرید.</p>
+  </div>
+  <div class="contact-number">09115117790</div>
+  <div class="contact-buttons">
+    <a class="call-btn" href="tel:09115117790">📞 تماس تلفنی</a>
+    <a class="whatsapp"
+       href="https://wa.me/989115117790?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%AE%D8%B1%DB%8C%D8%AF%20%DA%AF%D8%A7%D9%88%D8%B5%D9%86%D8%AF%D9%88%D9%82%20%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C%DB%8C%20%D9%85%DB%8C%E2%80%8C%D8%AE%D9%88%D8%A7%D9%87%D9%85."
+       target="_blank" rel="noopener">پیام در واتساپ</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <strong>آریا سیف گلستان</strong>
+  <p>فروشگاه تخصصی گاوصندوق</p>
+  <p>شماره تماس: 09115117790</p>
+  <p>تمام حقوق این سایت محفوظ است.</p>
+</footer>
+
+</body>
+  </html>
+  
